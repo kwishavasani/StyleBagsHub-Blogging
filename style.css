@@ -1,0 +1,75 @@
+body{
+    font-family: Arial,sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+header{
+    background-color: #e223868e;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+h2{
+    color: #8166d4;
+    border: 5px solid #d63384;
+    padding-left: 10px;
+}
+h3{
+    color: #c182cb;
+    border-left: 5px solid #9934be;
+    padding-left: 10px;
+}
+nav ul {
+    list-style-type: none;
+    background: #6340ca;
+    padding: 10px;
+}
+nav ul li {
+    display: inline;
+    margin-right: 15px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+nav ul li a:hover {
+    color: yellow;
+}
+.container {
+    padding: 20px;
+}
+.product {
+    display: inline-flexbox;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px;
+    text-align: center;
+    background: rgb(171, 90, 90);
+    padding: 15px;
+    border-radius: 10px;
+    height: 300px;   /* important for equal height */
+}
+.products-container {
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+.product img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+.product button{
+    margin-top: auto;
+}
+button {
+    background: black;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background: gray;
+}
